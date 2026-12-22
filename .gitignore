@@ -1,0 +1,12 @@
+# idea
+*.iml
+.idea/*
+
+# gradle
+build
+.gradle
+.kotlin
+
+# android
+local.properties
+captures

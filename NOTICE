@@ -1,0 +1,15 @@
+Compose Fast Scroll
+Copyright 2026 jahirtrap
+
+This library is a Jetpack Compose port of the following projects, both
+licensed under the Apache License, Version 2.0. The touch handling, the
+animations and the default styles are derived from them and were rewritten
+for Compose.
+
+AndroidFastScroll
+Copyright 2019 Google LLC
+https://github.com/zhanghai/AndroidFastScroll
+
+AndroidFastScroll-kt
+Copyright 2023-present StellarSand
+https://github.com/StellarSand/AndroidFastScroll-kt
